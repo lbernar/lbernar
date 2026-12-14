@@ -1,8 +1,8 @@
 # Lucas Bernardes
 
-Product engineer in Mogi Mirim, Brazil. I build AI agents that do real work for businesses, and I've been writing software professionally since 2018.
+Full-stack software engineer in Mogi Mirim, Brazil. I build AI agents for businesses, and I've been writing software professionally since 2018.
 
-I'm looking for a product or AI engineering role in the United States and I'm open to relocating (visa sponsorship required).
+I'm looking for an AI or full-stack engineering role in the United States and I'm open to relocating (visa sponsorship required).
 
 ## What I'm building
 
